@@ -1,4 +1,4 @@
-version=1.23.17
-built_at=2026-11-29T20:21:07.006Z
+version=1.23.19
+built_at=2026-12-01T01:08:20.777Z
 exes=otclient
 channel=official
